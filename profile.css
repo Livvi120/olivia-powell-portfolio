@@ -26,3 +26,10 @@
 @media(max-width:760px){.github-widget{gap:13px;padding:15px}.github-widget-icon{flex-basis:40px;height:40px}.github-widget-action{font-size:7px;gap:6px}}
 @media(max-width:420px){.github-widget{flex-wrap:wrap}.github-widget-action{margin-left:53px}}
 .github-widget-icon .github-mark{fill:#c7e5a7;stroke:none}
+.stem-content .section-kicker{margin-bottom:22px}
+.stem-reflection-details{margin-top:17px;border-top:1px solid var(--line);padding-top:12px}
+.stem-reflection-details summary{color:#cde5b8;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.stem-reflection-copy{margin-top:14px}
+.stem-reflection-copy p{max-width:750px;color:#a0afa0;font-size:11px;line-height:1.8}
+.stem-pdf-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#cde5b8;font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.stem-pdf-link:hover{color:#e4f3d3}
